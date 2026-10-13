@@ -1,0 +1,10 @@
+out/
+*.class
+
+# Secrets and runtime data: never commit private keys, password hashes or logs
+certs/
+data/
+logs/
+
+# Personal study notes
+NOTES_AR.md
