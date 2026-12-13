@@ -164,7 +164,7 @@ keytool -importcert -alias chatserver -file certs\server-cert.pem -storetype PKC
   -keystore certs\client-truststore.p12 -storepass changeit -noprompt
 ```
 
-`server-keystore.p12` holds the private key and stays on the server. Copy only `client-truststore.p12` into the `certs` folder on each client machine. `changeit` is a demo password: pass your own as the second argument and set the `CHAT_KEYSTORE_PASSWORD` environment variable on the server.
+`server-keystore.p12` holds the private key and stays on the server. Copy only `client-truststore.p12` into the `certs` folder on each client machine. `changeit` is a demo password. To use your own, pass it as the second argument, set the `CHAT_KEYSTORE_PASSWORD` environment variable on the server, and put the same value in `truststore_password` in `config/client.properties` on every client.
 
 ### 3. Run
 
