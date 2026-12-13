@@ -241,6 +241,6 @@ The same session (log in, send one message) was captured twice on the loopback a
 
 ## About
 
-Built by **Osama Alsuhaymi** for CPIT-630 (TCP/IP Programming), MSc in Information Technology, King Abdulaziz University, 2026.
+Built by **Osama Dakhel Alsuhaymi** for CPIT-630 (TCP/IP Programming), MSc in Information Technology, King Abdulaziz University, 2026.
 
 [LinkedIn](https://www.linkedin.com/in/osama43)
